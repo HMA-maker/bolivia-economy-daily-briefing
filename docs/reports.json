@@ -1,5 +1,11 @@
 [
   {
+    "iso": "2027-01-02",
+    "date": "2 de enero de 2027",
+    "url": "https://informe.consultoramaldonado.com/reports/2027-01-02.html",
+    "file": "reports/2027-01-02.html"
+  },
+  {
     "iso": "2027-01-01",
     "date": "1 de enero de 2027",
     "url": "https://informe.consultoramaldonado.com/reports/2027-01-01.html",
